@@ -1,28 +1,43 @@
 # 👋 Hi, I'm Chesta Gaur  
 
-🎓 **B.Tech CSE Graduate | Frontend Developer | Tech Enthusiast**  
-🚀 Passionate about crafting clean, responsive, and user-friendly web interfaces.  
-Currently exploring **React.js** and building projects to strengthen my frontend development portfolio.
+🎓 **B.Tech CSE Graduate | Python Backend Developer (Entry-Level)**  
+🚀 I am a motivated backend-focused developer building RESTful APIs using Python and FastAPI. 
+    Currently strengthening my backend fundamentals including API design, database integration 
+    (SQLAlchemy), and clean request/response handling.
+
+  I enjoy understanding how systems work behind the scenes and building reliable, structured backend services.
 
 ---
 
-A dedicated and motivated fresher with a strong foundation in web development and programming. 
-Proficient in HTML, CSS, JavaScript, and currently exploring React and Node.js to strengthen my skills in full-stack development. 
-Passionate about problem-solving, teamwork, and continuous learning. Currently, I am seeking opportunities as a Software Developer Intern / Entry-Level Engineer 
-to apply my skills and gain hands-on experience in professional projects.
+I am an entry-level backend developer with a strong foundation in Python and REST API development. 
+I have hands-on experience building backend services using FastAPI, implementing CRUD operations, 
+PATCH-based partial updates, and integrating SQL databases using SQLAlchemy ORM.
+
+I am actively transitioning from frontend to backend development and focusing on building 
+real-world backend projects to strengthen my understanding of scalable API design, 
+database interactions, and clean backend architecture.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Frontend:**  
-HTML5 • CSS3 • JavaScript (ES6+) • Bootstrap • React (learning phase)  
+**Backend:**
+- Python
+- FastAPI
+- REST APIs
+- SQLAlchemy (ORM)
+- SQLite (learning)
 
-**Additional Tools:**  
-Git • GitHub • VS Code • Figma (UI design basics)  
+**Frontend (Foundational):**
+- HTML5
+- CSS3
+- JavaScript (ES6+)
+- Bootstrap
 
-**Currently Exploring:**  
-React.js • Modern UI frameworks • APIs & JSON data integration  
+**Tools:**
+- Git & GitHub
+- VS Code
+- Postman / Swagger UI  
 
 ---
 
@@ -30,18 +45,19 @@ React.js • Modern UI frameworks • APIs & JSON data integration
 
 | Project | Description | Tech Stack |
 |----------|--------------|------------|
-| [🌐 Portfolio Website](https://github.com/chesta123/portfolio) | Personal portfolio showcasing skills and projects area | HTML, CSS, JS |
-| [☀️ Weather App](https://github.com/chesta123/weather-app) | Fetches live weather data using OpenWeather API | HTML, CSS, JS |
-| [💰 Expense Tracker](https://github.com/chesta123/expense-tracker) | Tracks daily expenses with local storage integration | HTML, CSS, JS |
-| [🍴 FoodMan Restaurant Website](https://github.com/chesta123/foodman) | Restaurant website with animations and responsive layout | HTML, CSS, JS, Bootstrap |
+| [NOVA - Python Virtual Assistant](https://github.com/Chesta-gaur/NOVA---Voice-Text-Virtual-Assistant.git) | Voice-based Python assistant for task automation and system commands | Python, Speech Recognition, APIs |
+| [TASK API - FastAPI](https://github.com/Chesta-gaur/fastapi-task-api.git) | REST API with CRUD, PATCH updates & SQL database integration | Python, FastAPI, SQLAlchemy |
+| [Weather App](https://chesta-gaur.github.io/Weather-App/) | Fetches live weather data using public API | HTML, CSS, JS |
+| [Expense Tracker](https://chesta-gaur.github.io/expense_tracker_app/) | Tracks daily expenses with local storage integration | HTML, CSS, JS |
+
 
 ---
 
 ### 🎯 Current Focus
-- Building **real-world frontend projects** to strengthen practical skills  
-- Learning **React.js** fundamentals (components, hooks, routing)  
-- Exploring **Python** for data analysis & AI basics  
-
+- Building backend REST APIs using Python & FastAPI
+- Strengthening SQL & database integration skills
+- Understanding backend architecture and API design principles
+- Preparing for entry-level backend / Python developer roles
 ---
 
 ### 🌐 Connect With Me
