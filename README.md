@@ -47,7 +47,7 @@ database interactions, and clean backend architecture.
 |----------|--------------|------------|
 | [NOVA - Python Virtual Assistant](https://github.com/Chesta-gaur/NOVA---Voice-Text-Virtual-Assistant.git) | Voice-based Python assistant for task automation and system commands | Python, Speech Recognition, APIs |
 | [TASK API - FastAPI](https://github.com/Chesta-gaur/fastapi-task-api.git) | REST API with CRUD, PATCH updates & SQL database integration | Python, FastAPI, SQLAlchemy |
-| [Weather App](https://chesta-gaur.github.io/Weather-App/) | Fetches live weather data using public API | HTML, CSS, JS |
+| [Weather App](https://chesta-gaur.github.io/Weather-App/) | Fetches live weather data using public API | HTML, CSS, JS, API |
 | [Expense Tracker](https://chesta-gaur.github.io/expense_tracker_app/) | Tracks daily expenses with local storage integration | HTML, CSS, JS |
 
 
