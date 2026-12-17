@@ -1,72 +1,70 @@
-# 👋 Hi, I'm Chesta Gaur  
+# 👋 Hi, I'm Chesta Gaur
 
-🎓 **B.Tech CSE Graduate | Python Backend Developer (Entry-Level)**  
-🚀 I am a motivated backend-focused developer building RESTful APIs using Python and FastAPI. 
-    Currently strengthening my backend fundamentals including API design, database integration 
-    (SQLAlchemy), and clean request/response handling.
+🎓 **B.Tech Computer Science Graduate | Backend Developer**  
+💻 **Go (Golang) | Python | REST API Development**
 
-  I enjoy understanding how systems work behind the scenes and building reliable, structured backend services.
+I'm a Backend Developer with professional experience in building and maintaining RESTful APIs using **Go (Golang)**. My work involves implementing backend business logic, handling API requests, validating data, and working with databases such as **Amazon DynamoDB and MySQL**.
 
----
+Alongside my professional experience, I have hands-on experience building backend applications and REST APIs using **Python and FastAPI**, with SQLAlchemy ORM and relational databases.
 
-I am an entry-level backend developer with a strong foundation in Python and REST API development. 
-I have hands-on experience building backend services using FastAPI, implementing CRUD operations, 
-PATCH-based partial updates, and integrating SQL databases using SQLAlchemy ORM.
-
-I am actively transitioning from frontend to backend development and focusing on building 
-real-world backend projects to strengthen my understanding of scalable API design, 
-database interactions, and clean backend architecture.
+I enjoy understanding how systems work behind the scenes and building structured, reliable backend services.
 
 ---
 
 ### 🛠️ Tech Stack & Tools
 
-**Backend:**
+**Programming Languages**
+- Go (Golang)
 - Python
-- FastAPI
-- REST APIs
-- SQLAlchemy (ORM)
-- SQLite (learning)
+- SQL
 
-**Frontend (Foundational):**
-- HTML5
-- CSS3
-- JavaScript (ES6+)
+**Backend Development**
+- RESTful API Development
+- Go API Development
+- FastAPI
+- SQLAlchemy ORM
+- Request Validation
+- Authentication & Authorization
+- API Design and Business Logic
+
+**Databases**
+- Amazon DynamoDB
+- MySQL
+- PostgreSQL
+- SQLite
+
+**Tools & Platforms**
+- Postman
+- NoSQL Workbench
+- Git & GitHub
+- Sublime Merge
+- Swagger UI
+
+**Frontend (Foundational)**
+- HTML5, CSS3
+- JavaScript
 - Bootstrap
 
-**Tools:**
-- Git & GitHub
-- VS Code
-- Postman / Swagger UI  
+---
+
+### 💼 Professional Experience
+
+**Software Developer – Backend | Evozone Technolabs Pvt. Ltd.**
+
+- Develop and maintain RESTful APIs using Go (Golang).
+- Implement backend business logic and API request handling.
+- Work with DynamoDB and MySQL for backend data operations.
+- Handle input validation and authentication-related functionality.
+- Test and debug APIs using Postman across local and development environments.
+- Validate API responses and database records to identify inconsistencies.
 
 ---
 
 ### 📂 Featured Projects
 
 | Project | Description | Tech Stack |
-|----------|--------------|------------|
-| [NOVA - Python Virtual Assistant](https://github.com/Chesta-gaur/NOVA---Voice-Text-Virtual-Assistant.git) | Voice-based Python assistant for task automation and system commands | Python, Speech Recognition, APIs |
-| [TASK API - FastAPI](https://github.com/Chesta-gaur/fastapi-task-api.git) | REST API with CRUD, PATCH updates & SQL database integration | Python, FastAPI, SQLAlchemy |
-| [Weather App](https://chesta-gaur.github.io/Weather-App/) | Fetches live weather data using public API | HTML, CSS, JS, API |
-| [Expense Tracker](https://chesta-gaur.github.io/expense_tracker_app/) | Tracks daily expenses with local storage integration | HTML, CSS, JS |
-
-
----
-
-### 🎯 Current Focus
-- Building backend REST APIs using Python & FastAPI
-- Strengthening SQL & database integration skills
-- Understanding backend architecture and API design principles
-- Preparing for entry-level backend / Python developer roles
----
-
-### 🌐 Connect With Me
-
-**Linkedin:** (https://www.linkedin.com/in/chesta-gaur-696739269/)  
-**Github:** (https://github.com/Chesta-gaur)  
-**Email:** (mailto:chestagaur004@gmail.com)
-
----
-
-💡 *“Code. Create. Contribute.”*  
-Always open to collaboration and learning opportunities!
+|---|---|---|
+| [Auth-Based Task Management API](https://github.com/Chesta-gaur/fastapi-task-api) | Backend API featuring JWT authentication, protected routes, task ownership, and database integration. | Python, FastAPI, SQLAlchemy, SQLite |
+| [Blog API with PostgreSQL](#) | Backend application demonstrating one-to-many database relationships and database migrations. | Python, FastAPI, SQLAlchemy, PostgreSQL, Alembic |
+| [NOVA – Python Virtual Assistant](https://github.com/Chesta-gaur/NOVA---Voice-Text-Virtual-Assistant) | Voice-based Python assistant for task automation and system commands. | Python, Speech Recognition |
+| [Weather App](
